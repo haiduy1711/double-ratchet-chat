@@ -1,0 +1,222 @@
+======================================================================
+ERROR: test_01_import_certificate (__main__.TestFramework.test_01_import_certificate)
+Test: Alice successfully received Bob's certificate
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\test_messenger.py", line 50, in setUp
+    self.alice_cert = self.alice.generate_certificate("alice")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\messenger.py", line 48, in generate_certificate
+    raise NotImplementedError("not implemented!")
+NotImplementedError: not implemented!
+
+======================================================================
+ERROR: test_02_gen_encrypted_message (__main__.TestFramework.test_02_gen_encrypted_message)
+Test: Alice successfully sent a message
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\test_messenger.py", line 50, in setUp
+    self.alice_cert = self.alice.generate_certificate("alice")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\messenger.py", line 48, in generate_certificate
+    raise NotImplementedError("not implemented!")
+NotImplementedError: not implemented!
+
+======================================================================
+ERROR: test_03_receive_encrypted_message (__main__.TestFramework.test_03_receive_encrypted_message)
+Test: Bob successfully decrypted message
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\test_messenger.py", line 50, in setUp
+    self.alice_cert = self.alice.generate_certificate("alice")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\messenger.py", line 48, in generate_certificate
+    raise NotImplementedError("not implemented!")
+NotImplementedError: not implemented!
+
+======================================================================
+ERROR: test_04_conversation (__main__.TestFramework.test_04_conversation)
+Test: Alice and Bob can have a conversation
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\test_messenger.py", line 50, in setUp
+    self.alice_cert = self.alice.generate_certificate("alice")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\messenger.py", line 48, in generate_certificate
+    raise NotImplementedError("not implemented!")
+NotImplementedError: not implemented!
+
+======================================================================
+ERROR: test_05_government_can_decrypt (__main__.TestFramework.test_05_government_can_decrypt)
+Test: Government can decrypt message from Alice to Bob
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\test_messenger.py", line 50, in setUp
+    self.alice_cert = self.alice.generate_certificate("alice")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\messenger.py", line 48, in generate_certificate
+    raise NotImplementedError("not implemented!")
+NotImplementedError: not implemented!
+
+======================================================================
+ERROR: test_06_invalid_certificates_are_rejected (__main__.TestFramework.test_06_invalid_certificates_are_rejected)
+Test: Invalid certificates are rejected
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\test_messenger.py", line 50, in setUp
+    self.alice_cert = self.alice.generate_certificate("alice")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\messenger.py", line 48, in generate_certificate
+    raise NotImplementedError("not implemented!")
+NotImplementedError: not implemented!
+
+======================================================================
+ERROR: test_07_message_replay_attack_detected (__main__.TestFramework.test_07_message_replay_attack_detected)
+Test: Message replay attacks are detected
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\test_messenger.py", line 50, in setUp
+    self.alice_cert = self.alice.generate_certificate("alice")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\messenger.py", line 48, in generate_certificate
+    raise NotImplementedError("not implemented!")
+NotImplementedError: not implemented!
+
+======================================================================
+ERROR: test_08_alice_reject_messages_not_intended_recipient (__main__.TestFramework.test_08_alice_reject_messages_not_intended_recipient)
+Test: Alice rejects messages where she is not the intended recipient
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\test_messenger.py", line 50, in setUp
+    self.alice_cert = self.alice.generate_certificate("alice")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\messenger.py", line 48, in generate_certificate
+    raise NotImplementedError("not implemented!")
+NotImplementedError: not implemented!
+
+======================================================================
+ERROR: test_09_alice_send_bob_stream_messages_with_no_response (__main__.TestFramework.test_09_alice_send_bob_stream_messages_with_no_response)
+Test: Alice can send Bob several messages with no response
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\test_messenger.py", line 50, in setUp
+    self.alice_cert = self.alice.generate_certificate("alice")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\messenger.py", line 48, in generate_certificate
+    raise NotImplementedError("not implemented!")
+NotImplementedError: not implemented!
+
+======================================================================
+ERROR: test_10_alice_send_bob_stream_messages_with_infrequent_response (__main__.TestFramework.test_10_alice_send_bob_stream_messages_with_infrequent_response)
+Test: Alice can send Bob several messages with infrequent response
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\test_messenger.py", line 50, in setUp
+    self.alice_cert = self.alice.generate_certificate("alice")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\messenger.py", line 48, in generate_certificate
+    raise NotImplementedError("not implemented!")
+NotImplementedError: not implemented!
+
+======================================================================
+ERROR: test_11_alice_receive_multiple_certificates (__main__.TestFramework.test_11_alice_receive_multiple_certificates)
+Test: Alice can receive several certificates
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\test_messenger.py", line 50, in setUp
+    self.alice_cert = self.alice.generate_certificate("alice")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\messenger.py", line 48, in generate_certificate
+    raise NotImplementedError("not implemented!")
+NotImplementedError: not implemented!
+
+======================================================================
+ERROR: test_12_alice_send_messages_multiple_parties (__main__.TestFramework.test_12_alice_send_messages_multiple_parties)
+Test: Alice can send messages to several people
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\test_messenger.py", line 50, in setUp
+    self.alice_cert = self.alice.generate_certificate("alice")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\messenger.py", line 48, in generate_certificate
+    raise NotImplementedError("not implemented!")
+NotImplementedError: not implemented!
+
+======================================================================
+ERROR: test_13_alice_receive_messages_multiple_parties (__main__.TestFramework.test_13_alice_receive_messages_multiple_parties)
+Test: Alice can receive messages from several people
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\test_messenger.py", line 50, in setUp
+    self.alice_cert = self.alice.generate_certificate("alice")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\messenger.py", line 48, in generate_certificate
+    raise NotImplementedError("not implemented!")
+NotImplementedError: not implemented!
+
+======================================================================
+ERROR: test_14_alice_initiate_convo_as_first_sender_another_as_first_receiver (__main__.TestFramework.test_14_alice_initiate_convo_as_first_sender_another_as_first_receiver)
+Test: Alice can start a convo and can receive a convo
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\test_messenger.py", line 50, in setUp
+    self.alice_cert = self.alice.generate_certificate("alice")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\messenger.py", line 48, in generate_certificate
+    raise NotImplementedError("not implemented!")
+NotImplementedError: not implemented!
+
+======================================================================
+ERROR: test_15_alice_can_have_multiple_simultaneous_convos (__main__.TestFramework.test_15_alice_can_have_multiple_simultaneous_convos)
+Test: Alice can have several simultaneous conversations
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\test_messenger.py", line 50, in setUp
+    self.alice_cert = self.alice.generate_certificate("alice")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\messenger.py", line 48, in generate_certificate
+    raise NotImplementedError("not implemented!")
+NotImplementedError: not implemented!
+
+======================================================================
+ERROR: test_16_gov_can_decrypt_simultaneous_convos (__main__.TestFramework.test_16_gov_can_decrypt_simultaneous_convos)
+Test: Government can decrypt several simultaneous conversations
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\test_messenger.py", line 50, in setUp
+    self.alice_cert = self.alice.generate_certificate("alice")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\messenger.py", line 48, in generate_certificate
+    raise NotImplementedError("not implemented!")
+NotImplementedError: not implemented!
+
+======================================================================
+ERROR: test_17_handles_shuffled_messages_in_single_stream (__main__.TestFramework.test_17_handles_shuffled_messages_in_single_stream)
+EXTRA CREDIT
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\test_messenger.py", line 50, in setUp
+    self.alice_cert = self.alice.generate_certificate("alice")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\messenger.py", line 48, in generate_certificate
+    raise NotImplementedError("not implemented!")
+NotImplementedError: not implemented!
+
+======================================================================
+ERROR: test_18_handles_where_shuffling_occurs_around_DH_ratchet_steps (__main__.TestFramework.test_18_handles_where_shuffling_occurs_around_DH_ratchet_steps)
+EXTRA CREDIT
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\test_messenger.py", line 50, in setUp
+    self.alice_cert = self.alice.generate_certificate("alice")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v0\messenger.py", line 48, in generate_certificate
+    raise NotImplementedError("not implemented!")
+NotImplementedError: not implemented!
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.026s
+
+FAILED (errors=18)
+
+Some tests failed. Failures: 0, Errors: 18
