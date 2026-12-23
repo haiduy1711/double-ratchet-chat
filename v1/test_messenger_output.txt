@@ -1,0 +1,46 @@
+$ python run_tests.py v1  # test_messenger.py
+
+
+1) Test passed: Alice successfully received Bob's certificate.
+
+2) Test passed: Alice successfully sent a message.
+
+3) Test passed: Bob successfully decrypted message.
+
+4) Test passed: Alice and Bob can have a conversation.
+
+5) Test passed: Government can decrypt message from Alice to Bob.
+
+6) Test passed: Invalid certificates are rejected.
+
+7) Test passed: Message replay attacks are detected.
+
+8) Test passed: Alice rejects messages where she is not the intended recipient.
+
+9) Test passed: Alice can send Bob several messages with no response.
+
+10) Test passed: Alice can send Bob several messages with infrequent response.
+
+11) Test passed: Alice can receive several certificates.
+
+12) Test passed: Alice can send messages to several people.
+
+13) Test passed: Alice can receive messages from several people.
+
+14) Test passed: Alice can start a convo and can receive a convo.
+
+15) Test passed: Alice can have several simultaneous conversations.
+
+16) Test passed: Government can decrypt several simultaneous conversations.
+
+----------------------------------------------------------------------
+
+17) EXTRA CREDIT -- Test passed: Bob can handle shuffled messages.
+
+18) EXTRA CREDIT -- Test passed: Handles messages where shuffling occurs around DH ratchet steps.
+
+All tests passed successfully!
+----------------------------------------------------------------------
+Ran 18 tests in 0.628s
+
+OK

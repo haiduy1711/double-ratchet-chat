@@ -1,0 +1,55 @@
+$ python run_tests.py v1  # test_experiments.py
+
+test_E01_header_tampering_and_session_survival (__main__.TestMessengerExperiments.test_E01_header_tampering_and_session_survival)
+E01: Tampering with a header field must cause receive_message to raise ... ERROR
+test_E02_replay_attack_rejected (__main__.TestMessengerExperiments.test_E02_replay_attack_rejected)
+E02: Re-delivering an already-decrypted (header, ciphertext) must raise ... ok
+test_E03_out_of_order_delivery (__main__.TestMessengerExperiments.test_E03_out_of_order_delivery)
+E03: Out-of-order delivery across a DH ratchet turn (Section 2.6). ... ERROR
+test_E04_bounded_storage (__main__.TestMessengerExperiments.test_E04_bounded_storage)
+E04: Exchanging 300 alternating messages must keep per-contact state in ... ok
+
+======================================================================
+ERROR: test_E01_header_tampering_and_session_survival (__main__.TestMessengerExperiments.test_E01_header_tampering_and_session_survival)
+E01: Tampering with a header field must cause receive_message to raise
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\starter_support\test_experiments.py", line 84, in test_E01_header_tampering_and_session_survival
+    self.assertEqual(self.bob.receive_message("alice", (header2, ciphertext2)), msg2)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v1\messenger.py", line 164, in receive_message
+    plaintext = decrypt_with_gcm(mk, ciphertext, header["receiver_iv"], str(header))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\starter_support\lib.py", line 125, in decrypt_with_gcm
+    plaintext = cipher.decrypt_and_verify(*ciphertext_info)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\Crypto\Cipher\_mode_gcm.py", line 567, in decrypt_and_verify
+    self.verify(received_mac_tag)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\Crypto\Cipher\_mode_gcm.py", line 508, in verify
+    raise ValueError("MAC check failed")
+ValueError: MAC check failed
+
+======================================================================
+ERROR: test_E03_out_of_order_delivery (__main__.TestMessengerExperiments.test_E03_out_of_order_delivery)
+E03: Out-of-order delivery across a DH ratchet turn (Section 2.6).
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\starter_support\test_experiments.py", line 135, in test_E03_out_of_order_delivery
+    self.assertEqual(self.bob.receive_message("alice", ct1), msg1)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\v1\messenger.py", line 164, in receive_message
+    plaintext = decrypt_with_gcm(mk, ciphertext, header["receiver_iv"], str(header))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Study\ITE10\20261\Intro CS\OptionalProject\double-ratchet-chat\starter_support\lib.py", line 125, in decrypt_with_gcm
+    plaintext = cipher.decrypt_and_verify(*ciphertext_info)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\Crypto\Cipher\_mode_gcm.py", line 567, in decrypt_and_verify
+    self.verify(received_mac_tag)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\Crypto\Cipher\_mode_gcm.py", line 508, in verify
+    raise ValueError("MAC check failed")
+ValueError: MAC check failed
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.420s
+
+FAILED (errors=2)
