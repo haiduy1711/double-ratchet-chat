@@ -1,0 +1,15 @@
+$ python run_tests.py v3  # test_experiments.py
+
+test_E01_header_tampering_and_session_survival (__main__.TestMessengerExperiments.test_E01_header_tampering_and_session_survival)
+E01: Tampering with a header field must cause receive_message to raise ... ok
+test_E02_replay_attack_rejected (__main__.TestMessengerExperiments.test_E02_replay_attack_rejected)
+E02: Re-delivering an already-decrypted (header, ciphertext) must raise ... ok
+test_E03_out_of_order_delivery (__main__.TestMessengerExperiments.test_E03_out_of_order_delivery)
+E03: Out-of-order delivery across a DH ratchet turn (Section 2.6). ... ok
+test_E04_bounded_storage (__main__.TestMessengerExperiments.test_E04_bounded_storage)
+E04: Exchanging 300 alternating messages must keep per-contact state in ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.096s
+
+OK
