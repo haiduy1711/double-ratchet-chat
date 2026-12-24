@@ -1,0 +1,7 @@
+IT4010E - Lab: End-to-End Encrypted Chat
+Group members:
+
+No. | Full name | Student ID
+1   | Le Minh Duc | 202416677
+2   | Pham Hai Duy | 202400102
+3   | Nguyen Minh Duc | 202400098
